@@ -1,0 +1,12 @@
+# Java class files
+*.class
+
+# Workspace files
+*.code-workspace
+
+# OS-generated files
+list_output.txt
+2026-*/
+
+# Project specific
+prompts.txt
