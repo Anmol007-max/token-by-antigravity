@@ -1,0 +1,16 @@
+Prompts and Token Counts:
+Prompt 1: Explain this code in detail.
+Token Count: 6
+
+Prompt 2: Refactor this function to be more efficient.
+Token Count: 8
+
+Prompt 3: Find potential bugs in this snippet.
+Token Count: 7
+
+Prompt 4: Write unit tests for this class.
+Token Count: 7
+
+Prompt 5: Implement a new feature based on this description.
+Token Count: 9
+

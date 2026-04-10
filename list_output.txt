@@ -1,0 +1,132 @@
+﻿
+
+    Directory: 
+    C:\Users\Anmol Mish
+    ra\AppData\Local\Pa
+    ckages\5319275A.Wha
+    tsAppDesktop_cv1g1g
+    vanyjgm\LocalState\
+    sessions\511AC09A66
+    A2B922491DF12649EE2
+    88C111CAD3B\transfe
+    rs
+
+
+Mode      LastWriteTime
+----      -------------
+d-----  19-01-2026     
+                  07:41
+d-----  22-02-2026     
+                  18:53
+d-----  23-03-2026     
+                  22:27
+d-----  10-04-2026     
+                  22:30
+-a----  10-04-2026     
+                  22:35
+
+
+    Directory: 
+    C:\Users\Anmol Mish
+    ra\AppData\Local\Pa
+    ckages\5319275A.Wha
+    tsAppDesktop_cv1g1g
+    vanyjgm\LocalState\
+    sessions\511AC09A66
+    A2B922491DF12649EE2
+    88C111CAD3B\transfe
+    rs\2026-03
+
+
+Mode      LastWriteTime
+----      -------------
+-a----  17-01-2026     
+                  18:45
+-a----  19-01-2026     
+                  07:41
+-a----  19-01-2026     
+                  07:41
+-a----  17-01-2026     
+                  18:38
+
+
+    Directory: 
+    C:\Users\Anmol Mish
+    ra\AppData\Local\Pa
+    ckages\5319275A.Wha
+    tsAppDesktop_cv1g1g
+    vanyjgm\LocalState\
+    sessions\511AC09A66
+    A2B922491DF12649EE2
+    88C111CAD3B\transfe
+    rs\2026-08
+
+
+Mode      LastWriteTime
+----      -------------
+-a----  22-02-2026     
+                  18:53
+-a----  22-02-2026     
+                  18:53
+
+
+    Directory: 
+    C:\Users\Anmol Mish
+    ra\AppData\Local\Pa
+    ckages\5319275A.Wha
+    tsAppDesktop_cv1g1g
+    vanyjgm\LocalState\
+    sessions\511AC09A66
+    A2B922491DF12649EE2
+    88C111CAD3B\transfe
+    rs\2026-12
+
+
+Mode      LastWriteTime
+----      -------------
+-a----  21-03-2026     
+                  23:19
+-a----  21-03-2026     
+                  23:19
+-a----  18-03-2026     
+                  21:12
+-a----  18-03-2026     
+                  21:13
+-a----  22-03-2026     
+                  18:03
+-a----  23-03-2026     
+                  22:27
+-a----  22-03-2026     
+                  19:23
+-a----  18-03-2026     
+                  21:09
+-a----  18-03-2026     
+                  21:09
+-a----  21-03-2026     
+                  22:08
+-a----  21-03-2026     
+                  22:08
+-a----  21-03-2026     
+                  23:19
+
+
+    Directory: 
+    C:\Users\Anmol Mish
+    ra\AppData\Local\Pa
+    ckages\5319275A.Wha
+    tsAppDesktop_cv1g1g
+    vanyjgm\LocalState\
+    sessions\511AC09A66
+    A2B922491DF12649EE2
+    88C111CAD3B\transfe
+    rs\2026-15
+
+
+Mode      LastWriteTime
+----      -------------
+-a----  10-04-2026     
+                  22:30
+-a----  10-04-2026     
+                  22:31
+
+
